@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-sports-navy text-sports-text font-sans antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-headings tracking-tight;
+  }
+}
+
+@layer components {
+  /* Glassmorphism Card Utility */
+  .glass-card {
+    @apply bg-sports-card/60 backdrop-blur-md border border-white/10 shadow-xl;
+  }
+
+  .glass-input {
+    @apply bg-white/5 border border-white/10 text-white rounded-lg focus:ring-2 focus:ring-sports-accent/50 focus:border-sports-accent outline-none transition-all;
+  }
+}
